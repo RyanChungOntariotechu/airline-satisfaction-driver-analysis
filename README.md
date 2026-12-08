@@ -39,7 +39,7 @@ python -m pip install pandas numpy matplotlib seaborn scikit-learn shap notebook
 | Research questions development | All members |
 | Data loading, exploration and cleaning | Gbadeyan Jewel Jaiyeola, Ryan Chung 
 | Q1: Overall passenger satisfaction | Gbadeyan Jewel Jaiyeola, Ryan Chung|
-| Exploring distributions | Valerie Mafany Ndeley | Ryan Chung, Ryan Chung|
+| Exploring distributions | Valerie Mafany Ndeley, Ryan Chung|
 | Q2: Service ratings | Diana Otieno, Ryan Chung|
 | Q3: Satisfaction by class | Diana Otieno, Ryan Chung | 
 | Q4: Correlations and predictive models, Ryan Chung |
